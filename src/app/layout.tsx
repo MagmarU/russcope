@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import QueryProvider from "@/providers/QueryProvider";
+import QueryProviderWrapper from "@/providers/QueryProviderWrapper";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -16,9 +15,9 @@ export default function RootLayout({
   return (
     <html lang="ru">
       <body>
-        <QueryProvider>
+        <QueryProviderWrapper>
           {children}
-        </QueryProvider>
+        </QueryProviderWrapper>
       </body>
     </html>
   );
